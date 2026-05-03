@@ -1,9 +1,24 @@
-# Next.js Resume - Isabella Campion
+Next.js Resume Page
+Project Overview
 
-This is a single-page next.js application that recreates my personal resume. The page is built using React (JSX) and styled with Tailwind CSS. The project uses Next.js App Router structure, JSX syntax, and utility-first styling with Tailwind.
+This project is a resume-style web application built using React and Next.js. It features an interactive counter component that updates in real time and demonstrates core frontend development concepts.
 
-## How to Run Locally
+Features
+Interactive counter with increment, decrement, and reset functionality
+Adjustable step input for dynamic updates
+Reusable React components using props
+Real-time updates using React state
+Technologies Used
+React
+Next.js
+JavaScript
+HTML/CSS
+How to Run the Project
+Clone the repository
+Navigate into the project folder
+Run npm install
+Run npm run dev
+Open http://localhost:3000 in your browser
+What I Learned
 
-1. Clone the repository:  
-```bash
-git clone https://github.com/<izzycamp>/nextjs-resume.git
+Through this project, I developed a stronger understanding of React state management, component reusability, and how to structure applications using Next.js. I also improved my ability to debug and organize frontend code effectively.
